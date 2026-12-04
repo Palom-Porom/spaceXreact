@@ -1,14 +1,6 @@
-import * as Geo from "./geo.json"
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+import { App } from './components/App.jsx';
+import '../styles/app.css';
 
-import { React } from 'react'
-import ReactDOM from 'react-dom/client'
-import { App } from "./components/app";
-
-document.addEventListener("DOMContentLoaded", setup)
-
-function setup() {
-    const root = ReactDOM.createRoot(document.getElementById('root'));
-    const element = <App />;
-    root.render(element);
-
-}
+createRoot(document.getElementById('root')).render(<App />);
